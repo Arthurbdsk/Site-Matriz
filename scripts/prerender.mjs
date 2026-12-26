@@ -115,6 +115,7 @@ function startStaticServer() {
 
 async function prerenderRoute(browser, route) {
   const page = await browser.newPage();
+  await page.emulateMediaFeatures([{ name: "prefers-reduced-motion", value: "reduce" }]);
   await page.goto(`http://localhost:${PORT}${route}`, { waitUntil: "networkidle0" });
 
   // Wait for the real page content to mount before snapshotting.

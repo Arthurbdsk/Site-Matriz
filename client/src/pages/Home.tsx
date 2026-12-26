@@ -1,3 +1,4 @@
+import Preloader from "@/components/Preloader";
 import { useEffect } from "react";
 import ScrollProgress from "@/components/ScrollProgress";
 import TopBar from "@/components/TopBar";
@@ -48,6 +49,7 @@ export default function Home() {
 
   return (
     <>
+      <Preloader />
       <Seo
         title="Instituto Matriz de Neurodesenvolvimento | Barueri, SP"
         description="Centro especializado em saúde, educação e neurodesenvolvimento infantil em Barueri, SP. Avaliação neuropsicológica, psicologia, fonoaudiologia, terapia ocupacional e integração sensorial para TEA, TDAH, TOD e transtornos de aprendizagem. Mais de 20 anos de experiência."

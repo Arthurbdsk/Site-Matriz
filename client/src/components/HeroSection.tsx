@@ -56,15 +56,8 @@ export default function HeroSection() {
       <div className="max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="flex flex-col xl:flex-row xl:items-center xl:gap-16">
         <div className="max-w-2xl text-left shrink-0">
-          <Reveal>
-            <span className="inline-flex items-center gap-2 rounded-full border border-border bg-white/70 px-4 py-1.5 text-sm font-medium text-brand-navy shadow-sm hover-lift">
-              <span className="relative w-2 h-2 rounded-full bg-[var(--brand-teal)] pulse-ring" />
-              Clínica Multidisciplinar
-            </span>
-          </Reveal>
-
           <Reveal delay={0.08}>
-            <h1 className="mt-6 text-4xl md:text-6xl font-bold leading-[1.08] text-brand-navy">
+            <h1 className="text-4xl md:text-6xl font-bold leading-[1.08] text-brand-navy">
               Dê o primeiro passo na evolução de{" "}
               <span className="brand-gradient-text">quem você ama</span>
             </h1>
