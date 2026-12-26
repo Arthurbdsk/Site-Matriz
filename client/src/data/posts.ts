@@ -12,6 +12,7 @@ import { pilaresTerapias1 } from "@/data/pilares/terapias-1";
 import { pilaresLinguagem1 } from "@/data/pilares/linguagem-1";
 import { pilaresAutismo3 } from "@/data/pilares/autismo-3";
 import { pilaresTdah2 } from "@/data/pilares/tdah-2";
+import { pilaresSono } from "@/data/pilares/sono";
 import { pilaresRelated } from "@/data/pilares/related";
 import { referenciasPorSlug, dadosPorSlug } from "@/data/pilares/dados";
 
@@ -1169,12 +1170,14 @@ const allRawPosts: RawPost[] = [
   ...pilaresLinguagem1,
   ...pilaresAutismo3,
   ...pilaresTdah2,
+  ...pilaresSono,
 ];
 
 const allRelated: Record<string, string[]> = {
   ...relatedMap,
   ...extraRelated,
   ...pilaresRelated,
+  "crianca-ronca-toda-noite": ["/blog/o-que-e-tdah", "/condicoes/tdah"],
 };
 
 export const posts: BlogPost[] = allRawPosts.map((post) => ({
