@@ -61,6 +61,9 @@ const POST_FILES = [
   ...readdirSync(path.join(ROOT, DATA_DIR))
     .filter((f) => f.startsWith("posts-extra") && f.endsWith(".ts"))
     .map((f) => path.join(DATA_DIR, f)),
+  ...readdirSync(path.join(ROOT, DATA_DIR, "editorial"))
+    .filter((f) => f.endsWith(".ts") && f !== "index.ts")
+    .map((f) => path.join(DATA_DIR, "editorial", f)),
   ...readdirSync(path.join(ROOT, DATA_DIR, "pilares"))
     .filter((f) => f.endsWith(".ts") && f !== "related.ts" && f !== "referencias.ts")
     .map((f) => path.join(DATA_DIR, "pilares", f)),

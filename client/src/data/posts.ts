@@ -14,6 +14,7 @@ import { pilaresAutismo3 } from "@/data/pilares/autismo-3";
 import { pilaresTdah2 } from "@/data/pilares/tdah-2";
 import { pilaresEnurese } from "@/data/pilares/enurese";
 import { pilaresConcussao } from "@/data/pilares/concussao";
+import { editorialPosts, editorialRelated } from "@/data/editorial";
 import { pilaresSono } from "@/data/pilares/sono";
 import { pilaresRelated } from "@/data/pilares/related";
 import { referenciasPorSlug, dadosPorSlug } from "@/data/pilares/dados";
@@ -1160,6 +1161,7 @@ const conditionLabels: Record<string, string> = {
 };
 
 const allRawPosts: RawPost[] = [
+  ...editorialPosts,
   ...rawPosts,
   ...extraPosts1,
   ...extraPosts2,
@@ -1181,6 +1183,7 @@ const allRelated: Record<string, string[]> = {
   ...relatedMap,
   ...extraRelated,
   ...pilaresRelated,
+  ...editorialRelated,
   "concussao-infantil-volta-a-escola": ["/condicoes/avaliacao-neuropsicologica"],
   "xixi-na-cama-crianca-quando-procurar-ajuda": ["/blog/crianca-ronca-toda-noite", "/condicoes/terapia-ocupacional"],
   "crianca-ronca-toda-noite": ["/blog/o-que-e-tdah", "/condicoes/tdah"],

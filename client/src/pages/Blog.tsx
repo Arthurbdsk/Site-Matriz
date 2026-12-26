@@ -24,7 +24,7 @@ export default function Blog() {
     <div className="min-h-screen flex flex-col bg-white">
       <Seo
         title="Blog do Instituto Matriz | Neurodesenvolvimento, saúde mental e educação"
-        description="Artigos sobre autismo, TDAH, regulação emocional, linguagem e rotina infantil, escritos pela equipe multidisciplinar do Instituto Matriz para famílias."
+        description="Artigos sobre autismo, TDAH, regulação emocional, linguagem e rotina infantil, publicados pelo Instituto Matriz para famílias."
         path="/blog"
         jsonLd={buildBlogSchema(posts)}
       />
@@ -51,14 +51,11 @@ export default function Blog() {
                 Voltar para o início
               </Link>
 
-              <span className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-brand-blue mb-5 shadow-sm animate-pop-in">
-                Blog do Instituto Matriz
-              </span>
               <h1 className="text-3xl md:text-5xl font-bold text-brand-navy mb-6">
                 Conteúdo sobre neurodesenvolvimento, saúde mental e educação
               </h1>
               <p className="text-lg text-foreground leading-relaxed">
-                Artigos escritos pela nossa equipe multidisciplinar para apoiar famílias
+                Artigos do Instituto Matriz para apoiar famílias
                 que convivem com autismo, TDAH, dificuldades de fala, sensibilidade
                 sensorial e desafios do dia a dia.
               </p>

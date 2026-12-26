@@ -199,6 +199,11 @@ export default function Post() {
                       {post.references.map((ref) => (
                         <li key={ref.title} className="text-sm text-muted-foreground leading-relaxed">
                           {ref.source}. <cite className="not-italic font-medium text-foreground">{ref.title}</cite>. {ref.publication}, {ref.year}.
+                          {ref.urls?.map((url, index) => (
+                            <span key={url}>{" "}<a href={url} aria-label={`Consultar fonte ${index + 1}: ${ref.title}`} className="text-brand-blue underline underline-offset-2">
+                              {ref.urls?.length === 1 ? "Consultar fonte" : `Consultar fonte ${index + 1}`}
+                            </a></span>
+                          ))}
                         </li>
                       ))}
                     </ol>

@@ -39,6 +39,7 @@ export interface PostReference {
   title: string;
   /** Journal, publisher or institutional body. */
   publication: string;
+  urls?: string[];
   year: string;
 }
 
